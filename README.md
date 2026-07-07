@@ -36,7 +36,7 @@ Ya están puestos los datos reales:
 - **Correo:** administracion@aprefrigerados.com
 
 El único texto genérico que puedes ajustar es la **ubicación** (actualmente
-"México · Cobertura nacional"), en `index.html`, sección `#contacto` y el footer.
+"Ciudad Guzmán, Jalisco"), en `index.html`, sección `#contacto`.
 Si cambias de número, actualiza también la variable `WHATSAPP_NUMBER` en
 `assets/js/main.js` (formato: `52` + 10 dígitos, sin espacios).
 

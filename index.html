@@ -7,13 +7,14 @@
 
   <title>AP Transportes Refrigerados | Cadena de frío nacional y a EE.UU.</title>
   <meta name="description" content="Transporte refrigerado con cadena de frío garantizada. Cobertura nacional y transfer a Estados Unidos, monitoreo GPS y de temperatura en tiempo real, botón de pánico y paro de emergencia. Cotiza tu carga hoy." />
-  <meta name="keywords" content="transporte refrigerado, cadena de frío, carga refrigerada, transfer Estados Unidos, monitoreo GPS, logística de alimentos, transporte de congelados, AP Refrigerados" />
+  <meta name="keywords" content="transporte refrigerado, cadena de frío, carga refrigerada, transfer Estados Unidos, refrigerated transport, cold chain, monitoreo GPS, logística de alimentos, AP Refrigerados" />
   <meta name="author" content="AP Transportes Refrigerados" />
   <link rel="canonical" href="https://aprefrigerados.com/" />
 
   <!-- Open Graph / redes sociales -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_MX" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:site_name" content="AP Transportes Refrigerados" />
   <meta property="og:title" content="AP Transportes Refrigerados | Cadena de frío nacional y a EE.UU." />
   <meta property="og:description" content="Transporte refrigerado con cadena de frío garantizada, monitoreo GPS y de temperatura en tiempo real, botón de pánico y paro de emergencia. Cobertura nacional y transfer a EE.UU." />
@@ -54,7 +55,7 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+  <a class="skip-link" href="#inicio" data-i18n="skip">Saltar al contenido</a>
 
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="site-header">
@@ -65,18 +66,24 @@
 
       <nav class="nav" id="nav" aria-label="Navegación principal">
         <ul class="nav__list">
-          <li><a href="#servicios" class="nav__link">Servicios</a></li>
-          <li><a href="#seguridad" class="nav__link">Seguridad</a></li>
-          <li><a href="#cobertura" class="nav__link">Cobertura</a></li>
-          <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
-          <li><a href="#contacto" class="nav__link">Contacto</a></li>
+          <li><a href="#servicios" class="nav__link" data-i18n="nav_serv">Servicios</a></li>
+          <li><a href="#seguridad" class="nav__link" data-i18n="nav_seg">Seguridad</a></li>
+          <li><a href="#cobertura" class="nav__link" data-i18n="nav_cob">Cobertura</a></li>
+          <li><a href="#nosotros" class="nav__link" data-i18n="nav_nos">Nosotros</a></li>
+          <li><a href="#contacto" class="nav__link" data-i18n="nav_con">Contacto</a></li>
         </ul>
-        <a href="#contacto" class="btn btn--primary nav__cta">Cotizar carga</a>
+        <a href="#contacto" class="btn btn--primary nav__cta" data-i18n="nav_cta">Cotizar carga</a>
       </nav>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="header__tools">
+        <button class="lang-switch" id="lang-switch" type="button" aria-label="Cambiar idioma" data-i18n-aria="lang_aria">
+          <span data-lang="es">ES</span>
+          <span data-lang="en">EN</span>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -88,27 +95,26 @@
         <div class="hero__content">
           <p class="hero__eyebrow">
             <span class="pulse-dot" aria-hidden="true"></span>
-            Cadena de frío garantizada · Nacional y EE.UU.
+            <span data-i18n="hero_eyebrow">Cadena de frío garantizada · Nacional y EE.UU.</span>
           </p>
-          <h1 class="hero__title">
+          <h1 class="hero__title" data-i18n-html="hero_title">
             Transporte <span class="text-gradient">refrigerado</span> confiable, seguro y monitoreado
           </h1>
-          <p class="hero__subtitle">
+          <p class="hero__subtitle" data-i18n="hero_subtitle">
             Movemos tu carga a temperatura controlada con monitoreo GPS y de temperatura en
             tiempo real. Cobertura en todo el país y transfer a Estados Unidos, con botón de
             pánico y paro de emergencia en cada unidad.
           </p>
           <div class="hero__actions">
-            <a href="#contacto" class="btn btn--primary btn--lg">Solicitar cotización</a>
-            <a href="#servicios" class="btn btn--ghost btn--lg">Ver servicios</a>
+            <a href="#contacto" class="btn btn--primary btn--lg" data-i18n="hero_cta1">Solicitar cotización</a>
+            <a href="#servicios" class="btn btn--ghost btn--lg" data-i18n="hero_cta2">Ver servicios</a>
           </div>
           <ul class="hero__badges">
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Temperatura -20°C a +8°C</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Rastreo 24/7</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Unidades certificadas</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="hero_badge1">Temperatura -20°C a +8°C</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="hero_badge2">Rastreo 24/7</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="hero_badge3">Unidades certificadas</span></li>
           </ul>
         </div>
-
       </div>
     </section>
 
@@ -116,9 +122,9 @@
     <section class="section" id="servicios">
       <div class="container">
         <div class="section__head">
-          <p class="section__eyebrow">Lo que hacemos</p>
-          <h2 class="section__title">Soluciones logísticas en frío, de punta a punta</h2>
-          <p class="section__lead">
+          <p class="section__eyebrow" data-i18n="serv_eyebrow">Lo que hacemos</p>
+          <h2 class="section__title" data-i18n="serv_title">Soluciones logísticas en frío, de punta a punta</h2>
+          <p class="section__lead" data-i18n="serv_lead">
             Cubrimos toda la cadena de frío con unidades modernas, personal capacitado y
             tecnología de monitoreo para que tu producto llegue en óptimas condiciones.
           </p>
@@ -129,8 +135,8 @@
             <div class="card__icon card__icon--blue">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg>
             </div>
-            <h3 class="card__title">Transporte refrigerado</h3>
-            <p class="card__text">
+            <h3 class="card__title" data-i18n="serv1_t">Transporte refrigerado</h3>
+            <p class="card__text" data-i18n="serv1_d">
               Carga a temperatura controlada para congelados y refrigerados. Mantenemos la
               cadena de frío desde el origen hasta la entrega, con registro de temperatura.
             </p>
@@ -140,8 +146,8 @@
             <div class="card__icon card__icon--cyan">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
             </div>
-            <h3 class="card__title">Cobertura nacional</h3>
-            <p class="card__text">
+            <h3 class="card__title" data-i18n="serv2_t">Cobertura nacional</h3>
+            <p class="card__text" data-i18n="serv2_d">
               Rutas a todo el país con programación flexible. Consolidado o carga completa,
               entregas locales y de larga distancia con seguimiento constante.
             </p>
@@ -151,8 +157,8 @@
             <div class="card__icon card__icon--blue">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
             </div>
-            <h3 class="card__title">Monitoreo GPS y de temperatura</h3>
-            <p class="card__text">
+            <h3 class="card__title" data-i18n="serv3_t">Monitoreo GPS y de temperatura</h3>
+            <p class="card__text" data-i18n="serv3_d">
               Rastreo en tiempo real de ubicación y temperatura las 24 horas. Alertas
               automáticas y reportes para que tengas visibilidad total de tu carga.
             </p>
@@ -162,8 +168,8 @@
             <div class="card__icon card__icon--cyan">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18M7 9V5h10v4M5 9v10h14V9M9 13h6"/></svg>
             </div>
-            <h3 class="card__title">Logística para alimentos y farma</h3>
-            <p class="card__text">
+            <h3 class="card__title" data-i18n="serv4_t">Logística para alimentos y farma</h3>
+            <p class="card__text" data-i18n="serv4_d">
               Especialistas en perecederos: lácteos, cárnicos, mariscos, frutas, verduras y
               productos farmacéuticos con requisitos estrictos de temperatura.
             </p>
@@ -173,8 +179,8 @@
             <div class="card__icon card__icon--blue">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h13V6l7 6-7 6v-6M2 8v8"/></svg>
             </div>
-            <h3 class="card__title">Transfer a Estados Unidos</h3>
-            <p class="card__text">
+            <h3 class="card__title" data-i18n="serv5_t">Transfer a Estados Unidos</h3>
+            <p class="card__text" data-i18n="serv5_d">
               Servicio de transfer transfronterizo hacia EE.UU. con manejo en la frontera,
               cuidando la cadena de frío y los tiempos de cruce de tu mercancía.
             </p>
@@ -184,8 +190,8 @@
             <div class="card__icon card__icon--red">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v6c0 5 3.8 8.5 9 9 5.2-.5 9-4 9-9V7z"/><path d="M12 8v4M12 16h.01"/></svg>
             </div>
-            <h3 class="card__title">Botón de pánico y paro de emergencia</h3>
-            <p class="card__text">
+            <h3 class="card__title" data-i18n="serv6_t">Botón de pánico y paro de emergencia</h3>
+            <p class="card__text" data-i18n="serv6_d">
               Seguridad para tu carga y operadores: botón de pánico y paro de motor a
               distancia ante cualquier emergencia o intento de robo, con respuesta inmediata.
             </p>
@@ -198,9 +204,9 @@
     <section class="section section--dark" id="seguridad">
       <div class="container">
         <div class="section__head">
-          <p class="section__eyebrow section__eyebrow--light">Tu carga protegida</p>
-          <h2 class="section__title section__title--light">Seguridad activa en cada viaje</h2>
-          <p class="section__lead section__lead--light">
+          <p class="section__eyebrow section__eyebrow--light" data-i18n="seg_eyebrow">Tu carga protegida</p>
+          <h2 class="section__title section__title--light" data-i18n="seg_title">Seguridad activa en cada viaje</h2>
+          <p class="section__lead section__lead--light" data-i18n="seg_lead">
             Combinamos tecnología y protocolos para reducir riesgos y proteger tanto tu
             carga como a nuestros operadores durante todo el trayecto.
           </p>
@@ -211,22 +217,22 @@
             <span class="security__icon">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v6c0 5 3.8 8.5 9 9 5.2-.5 9-4 9-9V7z"/></svg>
             </span>
-            <h3>Botón de pánico</h3>
-            <p>El operador activa una alerta que notifica de inmediato ante cualquier situación de riesgo.</p>
+            <h3 data-i18n="seg1_t">Botón de pánico</h3>
+            <p data-i18n="seg1_d">El operador activa una alerta que notifica de inmediato ante cualquier situación de riesgo.</p>
           </article>
           <article class="security__card">
             <span class="security__icon">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>
             </span>
-            <h3>Paro de emergencia a distancia</h3>
-            <p>Posibilidad de detener el motor de forma remota ante un intento de robo o desvío de ruta.</p>
+            <h3 data-i18n="seg2_t">Paro de emergencia a distancia</h3>
+            <p data-i18n="seg2_d">Posibilidad de detener el motor de forma remota ante un intento de robo o desvío de ruta.</p>
           </article>
           <article class="security__card">
             <span class="security__icon">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
             </span>
-            <h3>Rastreo GPS 24/7</h3>
-            <p>Ubicación y temperatura en tiempo real durante todo el trayecto de tu mercancía.</p>
+            <h3 data-i18n="seg3_t">Rastreo GPS 24/7</h3>
+            <p data-i18n="seg3_d">Ubicación y temperatura en tiempo real durante todo el trayecto de tu mercancía.</p>
           </article>
         </div>
       </div>
@@ -243,33 +249,33 @@
             <g class="pin"><circle cx="160" cy="150" r="9" fill="#00b4d8"/><circle cx="160" cy="150" r="4" fill="#fff"/></g>
             <g class="pin"><circle cx="300" cy="160" r="9" fill="#00b4d8"/><circle cx="300" cy="160" r="4" fill="#fff"/></g>
             <g class="pin"><circle cx="360" cy="120" r="10" fill="#ef4444"/><circle cx="360" cy="120" r="4" fill="#fff"/></g>
-            <text x="360" y="105" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#0a2540" text-anchor="middle">EE.UU.</text>
-            <text x="40" y="235" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#0a2540" text-anchor="middle">Origen</text>
+            <text x="360" y="105" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#0a2540" text-anchor="middle" data-i18n="map_us">EE.UU.</text>
+            <text x="40" y="235" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#0a2540" text-anchor="middle" data-i18n="map_origin">Origen</text>
           </svg>
         </div>
         <div class="coverage__content">
-          <p class="section__eyebrow">Dónde operamos</p>
-          <h2 class="section__title">De cualquier punto del país a EE.UU.</h2>
-          <p class="section__lead">
+          <p class="section__eyebrow" data-i18n="cob_eyebrow">Dónde operamos</p>
+          <h2 class="section__title" data-i18n="cob_title">De cualquier punto del país a EE.UU.</h2>
+          <p class="section__lead" data-i18n="cob_lead">
             Diseñamos la ruta más eficiente para tu carga refrigerada, con cobertura nacional
             y servicio de transfer transfronterizo hacia Estados Unidos.
           </p>
           <div class="coverage__grid">
             <div class="coverage__item">
-              <strong>Nacional</strong>
-              <span>Entregas locales, foráneas y de larga distancia en todo el territorio.</span>
+              <strong data-i18n="cob1_t">Nacional</strong>
+              <span data-i18n="cob1_d">Entregas locales, foráneas y de larga distancia en todo el territorio.</span>
             </div>
             <div class="coverage__item">
-              <strong>Frontera</strong>
-              <span>Transfer y coordinación en cruces fronterizos cuidando la cadena de frío.</span>
+              <strong data-i18n="cob2_t">Frontera</strong>
+              <span data-i18n="cob2_d">Transfer y coordinación en cruces fronterizos cuidando la cadena de frío.</span>
             </div>
             <div class="coverage__item">
-              <strong>Estados Unidos</strong>
-              <span>Enlace con operadores para entregas del otro lado de la frontera.</span>
+              <strong data-i18n="cob3_t">Estados Unidos</strong>
+              <span data-i18n="cob3_d">Enlace con operadores para entregas del otro lado de la frontera.</span>
             </div>
             <div class="coverage__item">
-              <strong>Rutas dedicadas</strong>
-              <span>Programación fija o bajo demanda según tus necesidades logísticas.</span>
+              <strong data-i18n="cob4_t">Rutas dedicadas</strong>
+              <span data-i18n="cob4_d">Programación fija o bajo demanda según tus necesidades logísticas.</span>
             </div>
           </div>
         </div>
@@ -280,29 +286,29 @@
     <section class="section section--soft">
       <div class="container">
         <div class="section__head">
-          <p class="section__eyebrow">Cómo trabajamos</p>
-          <h2 class="section__title">Un proceso simple y transparente</h2>
+          <p class="section__eyebrow" data-i18n="proc_eyebrow">Cómo trabajamos</p>
+          <h2 class="section__title" data-i18n="proc_title">Un proceso simple y transparente</h2>
         </div>
         <ol class="steps">
           <li class="step">
             <span class="step__num">1</span>
-            <h3>Cotización</h3>
-            <p>Cuéntanos qué, cuánto y a dónde. Te damos una propuesta clara en poco tiempo.</p>
+            <h3 data-i18n="proc1_t">Cotización</h3>
+            <p data-i18n="proc1_d">Cuéntanos qué, cuánto y a dónde. Te damos una propuesta clara en poco tiempo.</p>
           </li>
           <li class="step">
             <span class="step__num">2</span>
-            <h3>Programación</h3>
-            <p>Asignamos la unidad adecuada, temperatura y ruta óptima para tu carga.</p>
+            <h3 data-i18n="proc2_t">Programación</h3>
+            <p data-i18n="proc2_d">Asignamos la unidad adecuada, temperatura y ruta óptima para tu carga.</p>
           </li>
           <li class="step">
             <span class="step__num">3</span>
-            <h3>Monitoreo</h3>
-            <p>Seguimiento GPS y de temperatura en tiempo real durante todo el trayecto.</p>
+            <h3 data-i18n="proc3_t">Monitoreo</h3>
+            <p data-i18n="proc3_d">Seguimiento GPS y de temperatura en tiempo real durante todo el trayecto.</p>
           </li>
           <li class="step">
             <span class="step__num">4</span>
-            <h3>Entrega</h3>
-            <p>Tu producto llega en condiciones óptimas, con evidencia y confirmación.</p>
+            <h3 data-i18n="proc4_t">Entrega</h3>
+            <p data-i18n="proc4_d">Tu producto llega en condiciones óptimas, con evidencia y confirmación.</p>
           </li>
         </ol>
       </div>
@@ -312,36 +318,36 @@
     <section class="section" id="nosotros">
       <div class="container about">
         <div class="about__content">
-          <p class="section__eyebrow">Quiénes somos</p>
-          <h2 class="section__title">Especialistas en cadena de frío</h2>
-          <p class="section__lead">
+          <p class="section__eyebrow" data-i18n="nos_eyebrow">Quiénes somos</p>
+          <h2 class="section__title" data-i18n="nos_title">Especialistas en cadena de frío</h2>
+          <p class="section__lead" data-i18n="nos_lead">
             En AP Transportes Refrigerados llevamos años moviendo productos que no admiten
             errores. Combinamos unidades bien mantenidas, operadores capacitados y tecnología
             de monitoreo para entregar con la temperatura, seguridad y puntualidad que tu
             negocio necesita.
           </p>
           <ul class="about__list">
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Unidades con termógrafo y control de temperatura</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Operadores capacitados en manejo de cadena de frío</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Centro de monitoreo y respuesta ante emergencias</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Atención personalizada para cada cliente</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="nos_li1">Unidades con termógrafo y control de temperatura</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="nos_li2">Operadores capacitados en manejo de cadena de frío</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="nos_li3">Centro de monitoreo y respuesta ante emergencias</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="nos_li4">Atención personalizada para cada cliente</span></li>
           </ul>
         </div>
         <div class="about__values">
           <div class="value">
             <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v6c0 5 3.8 8.5 9 9 5.2-.5 9-4 9-9V7z"/></svg></span>
-            <h3>Confiabilidad</h3>
-            <p>Cumplimos lo que prometemos, cada entrega.</p>
+            <h3 data-i18n="val1_t">Confiabilidad</h3>
+            <p data-i18n="val1_d">Cumplimos lo que prometemos, cada entrega.</p>
           </div>
           <div class="value">
             <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <h3>Puntualidad</h3>
-            <p>Tiempos de entrega que puedes planear.</p>
+            <h3 data-i18n="val2_t">Puntualidad</h3>
+            <p data-i18n="val2_d">Tiempos de entrega que puedes planear.</p>
           </div>
           <div class="value">
             <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>
-            <h3>Calidad</h3>
-            <p>Cuidamos tu producto como si fuera nuestro.</p>
+            <h3 data-i18n="val3_t">Calidad</h3>
+            <p data-i18n="val3_d">Cuidamos tu producto como si fuera nuestro.</p>
           </div>
         </div>
       </div>
@@ -351,9 +357,9 @@
     <section class="section section--cta" id="contacto">
       <div class="container contact">
         <div class="contact__info">
-          <p class="section__eyebrow section__eyebrow--light">Hablemos</p>
-          <h2 class="section__title section__title--light">Cotiza tu carga refrigerada</h2>
-          <p class="section__lead section__lead--light">
+          <p class="section__eyebrow section__eyebrow--light" data-i18n="con_eyebrow">Hablemos</p>
+          <h2 class="section__title section__title--light" data-i18n="con_title">Cotiza tu carga refrigerada</h2>
+          <p class="section__lead section__lead--light" data-i18n="con_lead">
             Déjanos los datos de tu envío y un asesor te contactará. También puedes
             escribirnos directo por WhatsApp o llamarnos.
           </p>
@@ -362,25 +368,22 @@
             <li>
               <span class="contact__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg></span>
               <div>
-                <span class="contact__label">Teléfono</span>
-                <!-- TODO: reemplazar por el teléfono real -->
+                <span class="contact__label" data-i18n="con_phone_l">Teléfono</span>
                 <a href="tel:+523411508127">+52 341 150 8127</a>
               </div>
             </li>
             <li>
               <span class="contact__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m4 6 8 6 8-6"/></svg></span>
               <div>
-                <span class="contact__label">Correo</span>
-                <!-- TODO: reemplazar por el correo real -->
+                <span class="contact__label" data-i18n="con_email_l">Correo</span>
                 <a href="mailto:administracion@aprefrigerados.com">administracion@aprefrigerados.com</a>
               </div>
             </li>
             <li>
               <span class="contact__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
               <div>
-                <span class="contact__label">Ubicación</span>
-                <!-- TODO: reemplazar por la dirección real -->
-                <span>México · Cobertura nacional</span>
+                <span class="contact__label" data-i18n="con_loc_l">Ubicación</span>
+                <span data-i18n="con_loc_v">México · Cobertura nacional</span>
               </div>
             </li>
           </ul>
@@ -388,41 +391,41 @@
 
         <form class="contact__form" id="quote-form" novalidate>
           <div class="form__row">
-            <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
-            <input type="text" id="nombre" name="nombre" autocomplete="name" required placeholder="Tu nombre" />
+            <label for="nombre"><span data-i18n="form_nombre">Nombre</span> <span aria-hidden="true">*</span></label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required placeholder="Tu nombre" data-i18n-ph="ph_nombre" />
           </div>
           <div class="form__grid">
             <div class="form__row">
-              <label for="telefono">Teléfono <span aria-hidden="true">*</span></label>
-              <input type="tel" id="telefono" name="telefono" autocomplete="tel" required placeholder="10 dígitos" />
+              <label for="telefono"><span data-i18n="form_tel">Teléfono</span> <span aria-hidden="true">*</span></label>
+              <input type="tel" id="telefono" name="telefono" autocomplete="tel" required placeholder="10 dígitos" data-i18n-ph="ph_tel" />
             </div>
             <div class="form__row">
-              <label for="email">Correo</label>
-              <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@correo.com" />
+              <label for="email" data-i18n="form_email">Correo</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@correo.com" data-i18n-ph="ph_email" />
             </div>
           </div>
           <div class="form__grid">
             <div class="form__row">
-              <label for="tipo">Tipo de carga</label>
+              <label for="tipo" data-i18n="form_tipo">Tipo de carga</label>
               <select id="tipo" name="tipo">
-                <option value="Congelados">Congelados</option>
-                <option value="Refrigerados">Refrigerados</option>
-                <option value="Alimentos perecederos">Alimentos perecederos</option>
-                <option value="Farmacéutico">Farmacéutico</option>
-                <option value="Otro">Otro</option>
+                <option value="Congelados" data-i18n="opt_cong">Congelados</option>
+                <option value="Refrigerados" data-i18n="opt_ref">Refrigerados</option>
+                <option value="Alimentos perecederos" data-i18n="opt_ali">Alimentos perecederos</option>
+                <option value="Farmacéutico" data-i18n="opt_far">Farmacéutico</option>
+                <option value="Otro" data-i18n="opt_otro">Otro</option>
               </select>
             </div>
             <div class="form__row">
-              <label for="ruta">Ruta / Destino</label>
-              <input type="text" id="ruta" name="ruta" placeholder="Origen → Destino" />
+              <label for="ruta" data-i18n="form_ruta">Ruta / Destino</label>
+              <input type="text" id="ruta" name="ruta" placeholder="Origen → Destino" data-i18n-ph="ph_ruta" />
             </div>
           </div>
           <div class="form__row">
-            <label for="mensaje">Detalles del envío</label>
-            <textarea id="mensaje" name="mensaje" rows="3" placeholder="Peso aproximado, temperatura requerida, fechas..."></textarea>
+            <label for="mensaje" data-i18n="form_msg">Detalles del envío</label>
+            <textarea id="mensaje" name="mensaje" rows="3" placeholder="Peso aproximado, temperatura requerida, fechas..." data-i18n-ph="ph_msg"></textarea>
           </div>
-          <button type="submit" class="btn btn--primary btn--lg btn--block">Enviar por WhatsApp</button>
-          <p class="form__note">Al enviar se abrirá WhatsApp con tu solicitud lista para mandar.</p>
+          <button type="submit" class="btn btn--primary btn--lg btn--block" data-i18n="form_submit">Enviar por WhatsApp</button>
+          <p class="form__note" data-i18n="form_note">Al enviar se abrirá WhatsApp con tu solicitud lista para mandar.</p>
         </form>
       </div>
     </section>
@@ -433,24 +436,24 @@
     <div class="container footer__inner">
       <div class="footer__brand">
         <img src="assets/img/logo.png" alt="AP Transportes Refrigerados" class="footer__logo" width="879" height="619" />
-        <p>Transporte refrigerado con cadena de frío garantizada. Cobertura nacional y transfer a Estados Unidos.</p>
+        <p data-i18n="foot_brand">Transporte refrigerado con cadena de frío garantizada. Cobertura nacional y transfer a Estados Unidos.</p>
       </div>
       <nav class="footer__nav" aria-label="Enlaces del pie">
         <div>
-          <h4>Servicios</h4>
-          <a href="#servicios">Transporte refrigerado</a>
-          <a href="#servicios">Monitoreo GPS</a>
-          <a href="#cobertura">Transfer a EE.UU.</a>
-          <a href="#seguridad">Seguridad</a>
+          <h4 data-i18n="foot_serv_h">Servicios</h4>
+          <a href="#servicios" data-i18n="foot_serv1">Transporte refrigerado</a>
+          <a href="#servicios" data-i18n="foot_serv2">Monitoreo GPS</a>
+          <a href="#cobertura" data-i18n="foot_serv3">Transfer a EE.UU.</a>
+          <a href="#seguridad" data-i18n="foot_serv4">Seguridad</a>
         </div>
         <div>
-          <h4>Empresa</h4>
-          <a href="#nosotros">Nosotros</a>
-          <a href="#cobertura">Cobertura</a>
-          <a href="#contacto">Contacto</a>
+          <h4 data-i18n="foot_emp_h">Empresa</h4>
+          <a href="#nosotros" data-i18n="foot_emp1">Nosotros</a>
+          <a href="#cobertura" data-i18n="foot_emp2">Cobertura</a>
+          <a href="#contacto" data-i18n="foot_emp3">Contacto</a>
         </div>
         <div>
-          <h4>Contacto</h4>
+          <h4 data-i18n="foot_con_h">Contacto</h4>
           <a href="tel:+523411508127">+52 341 150 8127</a>
           <a href="mailto:administracion@aprefrigerados.com">administracion@aprefrigerados.com</a>
         </div>
@@ -458,17 +461,18 @@
     </div>
     <div class="footer__bottom">
       <div class="container footer__bottom-inner">
-        <span>© <span id="year">2026</span> AP Transportes Refrigerados. Todos los derechos reservados.</span>
+        <span>© <span id="year">2026</span> AP Transportes Refrigerados. <span data-i18n="foot_rights">Todos los derechos reservados.</span></span>
         <span>aprefrigerados.com</span>
       </div>
     </div>
   </footer>
 
   <!-- Botón flotante de WhatsApp -->
-  <a href="#" class="whatsapp-float" id="whatsapp-float" aria-label="Escríbenos por WhatsApp" target="_blank" rel="noopener">
+  <a href="#" class="whatsapp-float" id="whatsapp-float" aria-label="Escríbenos por WhatsApp" data-i18n-aria="wa_aria" target="_blank" rel="noopener">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11 19.7L3 29l6.5-1.7A13 13 0 1 0 16 3Zm7.5 18.3c-.3.9-1.8 1.7-2.5 1.8-.6.1-1.5.1-2.4-.2-.6-.2-1.3-.4-2.3-.8-4-1.7-6.6-5.8-6.8-6-.2-.3-1.6-2.1-1.6-4s1-2.8 1.3-3.2c.3-.4.7-.5 1-.5h.7c.2 0 .5-.1.8.6l1.2 2.8c.1.2.2.5 0 .8l-.5.8-.5.5c-.2.2-.4.4-.2.8.2.4 1 1.6 2.1 2.6 1.4 1.3 2.6 1.7 3 1.9.3.1.6.1.8-.1l1.1-1.3c.3-.4.6-.3.9-.2l2.6 1.3c.4.2.6.3.7.4.1.3.1.9-.2 1.7Z"/></svg>
   </a>
 
+  <script src="assets/js/i18n.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>

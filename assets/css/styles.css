@@ -97,9 +97,15 @@ button { font-family: inherit; cursor: pointer; }
   transition: box-shadow .25s, border-color .25s, background .25s;
 }
 .site-header.is-scrolled { box-shadow: var(--shadow-sm); border-bottom-color: var(--line); }
-.header__inner { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 20px; }
+.header__inner { display: flex; align-items: center; height: 74px; gap: 18px; }
+.brand { margin-right: auto; display: inline-flex; align-items: center; }
 .brand__logo { height: 52px; width: auto; }
 .footer__logo { height: 74px; width: auto; }
+.header__tools { display: flex; align-items: center; gap: 12px; }
+.lang-switch { display: inline-flex; align-items: center; border: 1.5px solid var(--line); border-radius: 999px; overflow: hidden; background: #fff; font-family: var(--font-head); font-weight: 700; font-size: 12.5px; line-height: 1; transition: border-color .2s; }
+.lang-switch span { padding: 7px 11px; color: var(--slate-500); transition: background .2s, color .2s; }
+.lang-switch span.is-active { background: var(--brand); color: #fff; }
+.lang-switch:hover { border-color: var(--brand-light); }
 
 .nav { display: flex; align-items: center; gap: 30px; }
 .nav__list { display: flex; align-items: center; gap: 26px; }

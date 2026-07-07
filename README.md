@@ -15,6 +15,7 @@ GitHub Pages, etc.).
 ├── index.html              # Página principal (todas las secciones)
 ├── assets/
 │   ├── css/styles.css      # Estilos (paleta basada en el azul del logo)
+│   ├── js/i18n.js          # Traducciones ES/EN y selector de idioma
 │   ├── js/main.js          # Menú móvil, animaciones y formulario → WhatsApp
 │   └── img/
 │       ├── logo.png        # Logo oficial de AP (usado en header y footer)
@@ -37,6 +38,22 @@ El único texto genérico que puedes ajustar es la **ubicación** (actualmente
 "México · Cobertura nacional"), en `index.html`, sección `#contacto` y el footer.
 Si cambias de número, actualiza también la variable `WHATSAPP_NUMBER` en
 `assets/js/main.js` (formato: `52` + 10 dígitos, sin espacios).
+
+## Sitio bilingüe (español / inglés)
+
+El sitio es **bilingüe**. En el header hay un selector **ES / EN** que cambia todo
+el contenido al instante (incluye el título, la descripción SEO, el formulario y
+el mensaje de WhatsApp). Además:
+
+- **Recuerda** la preferencia del visitante (localStorage).
+- **Detecta** el idioma del navegador en la primera visita: si está en inglés
+  muestra inglés, en cualquier otro caso muestra español.
+
+Los textos viven en **`assets/js/i18n.js`**, en el objeto `T` con dos bloques:
+`es` y `en`. Cada texto tiene una clave (p. ej. `hero_subtitle`). Para cambiar una
+frase, edita su valor en **ambos** idiomas. En el HTML, cada elemento traducible
+lleva un atributo `data-i18n="clave"` (o `data-i18n-html`, `data-i18n-ph` para
+campos con placeholder, `data-i18n-aria`).
 
 ### Sobre el logo
 

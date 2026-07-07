@@ -16,14 +16,22 @@
   var waFloat     = document.getElementById('whatsapp-float');
   var form        = document.getElementById('quote-form');
 
+  /* ---- Helper de traducción (lee el idioma activo de i18n.js) ---- */
+  function t(key, fallback) {
+    var dict = (window.APP_I18N && window.APP_I18N[window.APP_LANG]) || null;
+    return (dict && dict[key] != null) ? dict[key] : fallback;
+  }
+
   /* ---- Año dinámico en el footer ---- */
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   /* ---- Enlace del botón flotante de WhatsApp ---- */
-  if (waFloat) {
-    waFloat.href = 'https://wa.me/' + WHATSAPP_NUMBER +
-      '?text=' + encodeURIComponent('Hola AP Transportes Refrigerados, me gustaría cotizar un envío.');
+  function updateWaFloat() {
+    if (!waFloat) return;
+    waFloat.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
+      encodeURIComponent(t('wa_greeting', 'Hola AP Transportes Refrigerados, me gustaría cotizar un envío.'));
   }
+  updateWaFloat();
 
   /* ---- Sombra del header al hacer scroll ---- */
   var onScroll = function () {
@@ -38,7 +46,7 @@
     navToggle.addEventListener('click', function () {
       var open = nav.classList.toggle('is-open');
       navToggle.setAttribute('aria-expanded', String(open));
-      navToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      navToggle.setAttribute('aria-label', open ? t('nav_close', 'Cerrar menú') : t('nav_open', 'Abrir menú'));
     });
     // Cerrar al hacer clic en un enlace
     nav.querySelectorAll('a').forEach(function (link) {
@@ -104,15 +112,17 @@
       }
 
       var val = function (id) { var f = form.querySelector('#' + id); return f ? f.value.trim() : ''; };
+      var tipoSel = form.querySelector('#tipo');
+      var tipo = tipoSel ? tipoSel.options[tipoSel.selectedIndex].textContent.trim() : val('tipo');
       var lines = [
-        '*Nueva solicitud de cotización — aprefrigerados.com*',
+        t('wa_title', '*Nueva solicitud de cotización — aprefrigerados.com*'),
         '',
-        'Nombre: ' + val('nombre'),
-        'Teléfono: ' + val('telefono'),
-        val('email') ? 'Correo: ' + val('email') : '',
-        'Tipo de carga: ' + val('tipo'),
-        val('ruta') ? 'Ruta/Destino: ' + val('ruta') : '',
-        val('mensaje') ? 'Detalles: ' + val('mensaje') : ''
+        t('wa_name', 'Nombre') + ': ' + val('nombre'),
+        t('wa_phone', 'Teléfono') + ': ' + val('telefono'),
+        val('email') ? t('wa_email', 'Correo') + ': ' + val('email') : '',
+        t('wa_type', 'Tipo de carga') + ': ' + tipo,
+        val('ruta') ? t('wa_route', 'Ruta/Destino') + ': ' + val('ruta') : '',
+        val('mensaje') ? t('wa_details', 'Detalles') + ': ' + val('mensaje') : ''
       ].filter(Boolean);
 
       var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
@@ -124,4 +134,13 @@
       field.addEventListener('input', function () { field.classList.remove('invalid'); });
     });
   }
+
+  /* ---- Reaccionar al cambio de idioma ---- */
+  document.addEventListener('langchange', function () {
+    updateWaFloat();
+    if (navToggle && nav) {
+      var open = nav.classList.contains('is-open');
+      navToggle.setAttribute('aria-label', open ? t('nav_close', 'Cerrar menú') : t('nav_open', 'Abrir menú'));
+    }
+  });
 })();

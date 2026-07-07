@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AP">
+  <rect width="64" height="64" rx="14" fill="#1e5aaa"/>
+  <g fill="#ffffff">
+    <!-- A montaña -->
+    <path fill-rule="evenodd" d="M22 14 L8 50 H36 Z M22 32 L16 46 H28 Z"/>
+    <!-- P -->
+    <path fill-rule="evenodd" d="M38 14 h11 a10 10 0 0 1 0 20 h-5 v16 h-6 Z M44 21 h5 a4 4 0 0 1 0 8 h-5 Z"/>
+  </g>
+  <g fill="#8fc0ee">
+    <path d="M13 38 l2 7 l2 -7 z"/>
+    <path d="M27 38 l2 7 l2 -7 z"/>
+  </g>
+</svg>

@@ -7,7 +7,7 @@
   /* ---- CONFIGURA AQUÍ TUS DATOS ---- */
   // Número de WhatsApp en formato internacional, solo dígitos (país + número).
   // Ejemplo México: 52 + 10 dígitos  ->  '52XXXXXXXXXX'
-  var WHATSAPP_NUMBER = '520000000000'; // TODO: reemplazar por el número real
+  var WHATSAPP_NUMBER = '523411508127'; // México: 52 + 10 dígitos (341 150 8127)
 
   var header      = document.getElementById('site-header');
   var navToggle   = document.getElementById('nav-toggle');
@@ -68,7 +68,7 @@
 
   /* ---- Animación de entrada (reveal) ---- */
   var revealEls = document.querySelectorAll(
-    '.card, .stat, .step, .value, .coverage__item, .security__list li, .contact__form, .about__content, .coverage__content, .security__content'
+    '.card, .step, .value, .coverage__item, .security__card, .contact__form, .about__content, .coverage__content'
   );
   revealEls.forEach(function (el) { el.classList.add('reveal'); });
   if ('IntersectionObserver' in window) {
@@ -84,29 +84,6 @@
     revealEls.forEach(function (el, i) { el.dataset.i = i % 4; io.observe(el); });
   } else {
     revealEls.forEach(function (el) { el.classList.add('is-visible'); });
-  }
-
-  /* ---- Contador animado de estadísticas ---- */
-  var counters = document.querySelectorAll('.stat__num[data-count]');
-  var animateCount = function (el) {
-    var target = parseInt(el.dataset.count, 10);
-    var dur = 1400, start = null;
-    var tick = function (t) {
-      if (!start) start = t;
-      var p = Math.min((t - start) / dur, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(eased * target);
-      if (p < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  };
-  if ('IntersectionObserver' in window && counters.length) {
-    var cio = new IntersectionObserver(function (entries, obs) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { animateCount(entry.target); obs.unobserve(entry.target); }
-      });
-    }, { threshold: 0.5 });
-    counters.forEach(function (c) { cio.observe(c); });
   }
 
   /* ---- Formulario -> WhatsApp ---- */

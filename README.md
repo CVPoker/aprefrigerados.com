@@ -17,7 +17,8 @@ GitHub Pages, etc.).
 │   ├── css/styles.css      # Estilos (paleta basada en el azul del logo)
 │   ├── js/main.js          # Menú móvil, animaciones y formulario → WhatsApp
 │   └── img/
-│       ├── logo.svg        # Logo (versión vectorial de referencia)
+│       ├── logo.png        # Logo oficial de AP (usado en header y footer)
+│       ├── logo.svg        # Versión vectorial de respaldo del logo
 │       ├── favicon.svg     # Ícono de la pestaña
 │       └── og-image.svg    # Imagen para redes sociales
 ├── robots.txt              # SEO
@@ -25,34 +26,24 @@ GitHub Pages, etc.).
 └── vercel.json             # Config de despliegue (headers y caché)
 ```
 
-## Personalización rápida (importante)
+## Datos de contacto configurados
 
-Reemplaza los datos de ejemplo por los reales. Búscalos por el comentario `TODO`:
+Ya están puestos los datos reales:
 
-1. **Número de WhatsApp** — en `assets/js/main.js`, variable `WHATSAPP_NUMBER`
-   (formato internacional solo con dígitos, ej. México: `52` + 10 dígitos).
-2. **Teléfono, correo y ubicación** — en `index.html`, sección `#contacto` y el
-   footer (etiquetas `tel:`, `mailto:` y el texto de ubicación).
-3. **Cifras** (años, unidades, % entregas, estados) — en `index.html`, sección
-   `.stats` (atributos `data-count`).
-4. **Logo oficial** — ver la nota abajo.
+- **Teléfono / WhatsApp:** +52 341 150 8127
+- **Correo:** administracion@aprefrigerados.com
 
-### Reemplazar el logo por el archivo oficial
+El único texto genérico que puedes ajustar es la **ubicación** (actualmente
+"México · Cobertura nacional"), en `index.html`, sección `#contacto` y el footer.
+Si cambias de número, actualiza también la variable `WHATSAPP_NUMBER` en
+`assets/js/main.js` (formato: `52` + 10 dígitos, sin espacios).
 
-`assets/img/logo.svg` es una **recreación vectorial** del logo para que el sitio
-se vea completo. Para usar el logo original en alta resolución:
+### Sobre el logo
 
-- **Opción A (recomendada):** exporta el logo como **SVG** desde el programa de
-  diseño y guárdalo como `assets/img/logo.svg` (reemplazando el actual). El SVG
-  escala perfecto en cualquier pantalla.
-- **Opción B:** guarda el logo como `assets/img/logo.png` (fondo transparente,
-  ~400 px de alto) y cambia en `index.html` las dos referencias
-  `assets/img/logo.svg` por `assets/img/logo.png`.
-
-> El footer usa un filtro CSS (`brightness(0) invert(1)`) que vuelve blanco el
-> logo sobre el fondo oscuro. Funciona mejor con un logo de un solo color y fondo
-> transparente. Si tu logo es a color, crea una versión blanca aparte
-> (`logo-white.svg`) y cámbiala en la clase `.footer__logo`.
+El logo oficial (`assets/img/logo.png`) se usa en el header y en el footer (sobre
+una placa blanca para conservar el color). Si más adelante tienes una versión en
+**SVG**, guárdala y cambia las dos referencias `assets/img/logo.png` de
+`index.html` por el nuevo archivo para que escale perfecto en cualquier pantalla.
 
 ## Ver el sitio localmente
 

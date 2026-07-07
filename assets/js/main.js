@@ -76,7 +76,7 @@
 
   /* ---- Animación de entrada (reveal) ---- */
   var revealEls = document.querySelectorAll(
-    '.card, .step, .value, .coverage__item, .security__card, .contact__form, .about__content, .coverage__content'
+    '.card, .step, .value, .coverage__item, .security__card, .fleet-item, .contact__form, .about__content, .coverage__content'
   );
   revealEls.forEach(function (el) { el.classList.add('reveal'); });
   if ('IntersectionObserver' in window) {

@@ -14,7 +14,7 @@
       lang_aria: 'Cambiar idioma',
 
       nav_serv: 'Servicios', nav_seg: 'Seguridad', nav_cob: 'Cobertura',
-      nav_nos: 'Nosotros', nav_con: 'Contacto', nav_cta: 'Cotizar carga',
+      nav_nos: 'Nosotros', nav_flota: 'Flota', nav_con: 'Contacto', nav_cta: 'Cotizar carga',
 
       hero_eyebrow: 'Cadena de frío garantizada · Nacional y EE.UU.',
       hero_title: 'Transporte <span class="text-gradient">refrigerado</span> confiable, seguro y monitoreado',
@@ -75,6 +75,10 @@
       val2_t: 'Puntualidad', val2_d: 'Tiempos de entrega que puedes planear.',
       val3_t: 'Calidad', val3_d: 'Cuidamos tu producto como si fuera nuestro.',
 
+      fleet_eyebrow: 'Nuestra flota',
+      fleet_title: 'Unidades modernas y bien equipadas',
+      fleet_lead: 'Tractocamiones y cajas refrigeradas de 53 pies con equipo de frío, listas para carga nacional y cruce a Estados Unidos.',
+
       con_eyebrow: 'Hablemos',
       con_title: 'Cotiza tu carga refrigerada',
       con_lead: 'Déjanos los datos de tu envío y un asesor te contactará. También puedes escribirnos directo por WhatsApp o llamarnos.',
@@ -111,7 +115,7 @@
       lang_aria: 'Change language',
 
       nav_serv: 'Services', nav_seg: 'Security', nav_cob: 'Coverage',
-      nav_nos: 'About us', nav_con: 'Contact', nav_cta: 'Get a quote',
+      nav_nos: 'About us', nav_flota: 'Fleet', nav_con: 'Contact', nav_cta: 'Get a quote',
 
       hero_eyebrow: 'Guaranteed cold chain · Nationwide & USA',
       hero_title: 'Reliable, secure and monitored <span class="text-gradient">refrigerated</span> transport',
@@ -171,6 +175,10 @@
       val1_t: 'Reliability', val1_d: 'We deliver on our promises, every time.',
       val2_t: 'Punctuality', val2_d: 'Delivery times you can plan around.',
       val3_t: 'Quality', val3_d: 'We treat your product as if it were our own.',
+
+      fleet_eyebrow: 'Our fleet',
+      fleet_title: 'Modern, well-equipped units',
+      fleet_lead: 'Tractor units and 53-foot refrigerated trailers with cooling equipment, ready for domestic freight and crossing into the United States.',
 
       con_eyebrow: 'Let’s talk',
       con_title: 'Get a quote for your refrigerated cargo',

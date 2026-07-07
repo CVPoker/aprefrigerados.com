@@ -21,7 +21,8 @@ GitHub Pages, etc.).
 │       ├── logo.png        # Logo oficial de AP (usado en header y footer)
 │       ├── logo.svg        # Versión vectorial de respaldo del logo
 │       ├── favicon.svg     # Ícono de la pestaña
-│       └── og-image.svg    # Imagen para redes sociales
+│       ├── og-image.svg    # Imagen para redes sociales
+│       └── fleet-1..4.jpg  # Fotos reales de la flota (sección "Nuestra flota")
 ├── robots.txt              # SEO
 ├── sitemap.xml             # SEO
 └── vercel.json             # Config de despliegue (headers y caché)

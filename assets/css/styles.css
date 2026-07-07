@@ -243,7 +243,7 @@ button { font-family: inherit; cursor: pointer; }
   grid-template-rows: 236px 236px;
   grid-template-areas:
     "big big tall"
-    "a   b   tall";
+    "a   a   tall";
   gap: 16px;
 }
 .fleet-item { margin: 0; position: relative; overflow: hidden; border-radius: var(--radius); box-shadow: var(--shadow); background: var(--ice-100); }
@@ -254,7 +254,6 @@ button { font-family: inherit; cursor: pointer; }
 .fleet-item:nth-child(1) { grid-area: big; }
 .fleet-item:nth-child(2) { grid-area: tall; }
 .fleet-item:nth-child(3) { grid-area: a; }
-.fleet-item:nth-child(4) { grid-area: b; }
 
 /* ---------- Contacto ---------- */
 .section--cta { background: var(--brand-navy); background-image: radial-gradient(800px 400px at 10% 0%, rgba(23,162,201,.2), transparent 55%), linear-gradient(160deg, var(--brand-700), var(--brand-navy)); }
@@ -320,19 +319,18 @@ button { font-family: inherit; cursor: pointer; }
 @media (max-width: 860px) {
   .fleet-grid {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 210px 210px 210px;
+    grid-template-rows: 210px 210px;
     grid-template-areas:
       "big  big"
-      "tall a"
-      "b    b";
+      "tall a";
   }
 }
 
 @media (max-width: 520px) {
   .fleet-grid {
     grid-template-columns: 1fr;
-    grid-template-rows: repeat(4, 220px);
-    grid-template-areas: "big" "tall" "a" "b";
+    grid-template-rows: repeat(3, 220px);
+    grid-template-areas: "big" "tall" "a";
   }
 }
 

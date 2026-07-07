@@ -1,5 +1,5 @@
 /* =========================================================
-   AP Transportes Refrigerados — Bilingüe (ES / EN)
+   Transportes Refrigerados AP — Bilingüe (ES / EN)
    Cambia el contenido con atributos data-i18n y recuerda
    la preferencia. Para editar textos, modifica el objeto T.
    ========================================================= */
@@ -8,7 +8,7 @@
 
   var T = {
     es: {
-      meta_title: 'AP Transportes Refrigerados | Cadena de frío nacional y a EE.UU.',
+      meta_title: 'Transportes Refrigerados AP | Cadena de frío nacional y a EE.UU.',
       meta_desc: 'Transporte refrigerado con cadena de frío garantizada. Cobertura nacional y transfer a Estados Unidos, monitoreo GPS y de temperatura en tiempo real, botón de pánico y paro de emergencia. Cotiza tu carga hoy.',
       skip: 'Saltar al contenido',
       lang_aria: 'Cambiar idioma',
@@ -66,7 +66,7 @@
 
       nos_eyebrow: 'Quiénes somos',
       nos_title: 'Especialistas en cadena de frío',
-      nos_lead: 'En AP Transportes Refrigerados llevamos años moviendo productos que no admiten errores. Combinamos unidades bien mantenidas, operadores capacitados y tecnología de monitoreo para entregar con la temperatura, seguridad y puntualidad que tu negocio necesita.',
+      nos_lead: 'En Transportes Refrigerados AP llevamos años moviendo productos que no admiten errores. Combinamos unidades bien mantenidas, operadores capacitados y tecnología de monitoreo para entregar con la temperatura, seguridad y puntualidad que tu negocio necesita.',
       nos_li1: 'Unidades con termógrafo y control de temperatura',
       nos_li2: 'Operadores capacitados en manejo de cadena de frío',
       nos_li3: 'Centro de monitoreo y respuesta ante emergencias',
@@ -101,7 +101,7 @@
       foot_rights: 'Todos los derechos reservados.',
 
       wa_aria: 'Escríbenos por WhatsApp',
-      wa_greeting: 'Hola AP Transportes Refrigerados, me gustaría cotizar un envío.',
+      wa_greeting: 'Hola Transportes Refrigerados AP, me gustaría cotizar un envío.',
       wa_title: '*Nueva solicitud de cotización — aprefrigerados.com*',
       wa_name: 'Nombre', wa_phone: 'Teléfono', wa_email: 'Correo',
       wa_type: 'Tipo de carga', wa_route: 'Ruta/Destino', wa_details: 'Detalles',
@@ -109,7 +109,7 @@
     },
 
     en: {
-      meta_title: 'AP Transportes Refrigerados | Nationwide & USA cold-chain transport',
+      meta_title: 'Transportes Refrigerados AP | Nationwide & USA cold-chain transport',
       meta_desc: 'Refrigerated transport with a guaranteed cold chain. Nationwide coverage and transfer to the United States, real-time GPS and temperature monitoring, panic button and emergency engine stop. Get a quote today.',
       skip: 'Skip to content',
       lang_aria: 'Change language',
@@ -167,7 +167,7 @@
 
       nos_eyebrow: 'Who we are',
       nos_title: 'Cold chain specialists',
-      nos_lead: 'At AP Transportes Refrigerados we have spent years moving products that leave no room for error. We combine well-maintained units, trained drivers and monitoring technology to deliver with the temperature, safety and punctuality your business needs.',
+      nos_lead: 'At Transportes Refrigerados AP we have spent years moving products that leave no room for error. We combine well-maintained units, trained drivers and monitoring technology to deliver with the temperature, safety and punctuality your business needs.',
       nos_li1: 'Units with thermograph and temperature control',
       nos_li2: 'Drivers trained in cold-chain handling',
       nos_li3: 'Monitoring center and emergency response',
@@ -202,7 +202,7 @@
       foot_rights: 'All rights reserved.',
 
       wa_aria: 'Message us on WhatsApp',
-      wa_greeting: 'Hello AP Transportes Refrigerados, I’d like to get a quote for a shipment.',
+      wa_greeting: 'Hello Transportes Refrigerados AP, I’d like to get a quote for a shipment.',
       wa_title: '*New quote request — aprefrigerados.com*',
       wa_name: 'Name', wa_phone: 'Phone', wa_email: 'Email',
       wa_type: 'Cargo type', wa_route: 'Route/Destination', wa_details: 'Details',

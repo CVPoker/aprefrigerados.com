@@ -1,5 +1,5 @@
 /* =========================================================
-   AP Transportes Refrigerados — Interacciones
+   Transportes Refrigerados AP — Interacciones
    ========================================================= */
 (function () {
   'use strict';
@@ -29,7 +29,7 @@
   function updateWaFloat() {
     if (!waFloat) return;
     waFloat.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
-      encodeURIComponent(t('wa_greeting', 'Hola AP Transportes Refrigerados, me gustaría cotizar un envío.'));
+      encodeURIComponent(t('wa_greeting', 'Hola Transportes Refrigerados AP, me gustaría cotizar un envío.'));
   }
   updateWaFloat();
 

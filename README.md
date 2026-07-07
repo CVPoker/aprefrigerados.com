@@ -1,6 +1,6 @@
-# AP Transportes Refrigerados — aprefrigerados.com
+# Transportes Refrigerados AP — aprefrigerados.com
 
-Sitio web (landing page) para **AP Transportes Refrigerados**: transporte con
+Sitio web (landing page) para **Transportes Refrigerados AP**: transporte con
 cadena de frío, cobertura nacional y transfer a Estados Unidos, monitoreo GPS y
 de temperatura, botón de pánico y paro de emergencia.
 

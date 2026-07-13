@@ -23,6 +23,9 @@ GitHub Pages, etc.).
 │       ├── favicon.svg     # Ícono de la pestaña
 │       ├── og-image.svg    # Imagen para redes sociales
 │       └── fleet-1..3.jpg  # Fotos reales de la flota (sección "Nuestra flota")
+├── email/                  # Firma de correo de marca + guía de alias rutas@/ventas@
+│   ├── firma-william-soto.html
+│   └── README.md
 ├── robots.txt              # SEO
 ├── sitemap.xml             # SEO
 └── vercel.json             # Config de despliegue (headers y caché)
